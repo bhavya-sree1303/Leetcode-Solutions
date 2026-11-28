@@ -713,6 +713,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0094-binary-tree-inorder-traversal](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0173-binary-search-tree-iterator](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0224-basic-calculator](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0224-basic-calculator/) | Hard |
 | [0234-palindrome-linked-list](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0682-baseball-game](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0682-baseball-game/) | Easy |
@@ -728,6 +729,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0173-binary-search-tree-iterator](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0563-binary-tree-tilt/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
@@ -740,6 +742,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0173-binary-search-tree-iterator](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0563-binary-tree-tilt/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
@@ -821,6 +824,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0173-binary-search-tree-iterator](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0897-increasing-order-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
@@ -973,4 +977,12 @@
 | ------- | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0563-binary-tree-tilt/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0173-binary-search-tree-iterator](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
+## Iterator
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0173-binary-search-tree-iterator](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
 <!---LeetCode Topics End-->
