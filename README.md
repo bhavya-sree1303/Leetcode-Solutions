@@ -701,6 +701,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0563-binary-tree-tilt/) | Easy |
+| [0897-increasing-order-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2685-count-the-number-of-complete-components/) | Medium |
@@ -716,6 +717,7 @@
 | [0234-palindrome-linked-list](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0682-baseball-game](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0682-baseball-game/) | Easy |
 | [0769-max-chunks-to-make-sorted](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
+| [0897-increasing-order-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 ## Tree
@@ -728,6 +730,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0563-binary-tree-tilt/) | Easy |
+| [0897-increasing-order-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -739,6 +742,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0563-binary-tree-tilt/) | Easy |
+| [0897-increasing-order-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -817,6 +821,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0897-increasing-order-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
