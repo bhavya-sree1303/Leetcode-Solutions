@@ -594,6 +594,7 @@
 | [0101-symmetric-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
@@ -709,6 +710,7 @@
 | [0437-path-sum-iii](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0437-path-sum-iii/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0563-binary-tree-tilt/) | Easy |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
@@ -743,6 +745,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0563-binary-tree-tilt/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Binary Tree
@@ -759,6 +762,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0563-binary-tree-tilt/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Simulation
@@ -840,6 +844,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0173-binary-search-tree-iterator](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0700-search-in-a-binary-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0897-increasing-order-search-tree/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
