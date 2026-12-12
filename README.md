@@ -42,6 +42,7 @@
 | [0891-sum-of-subsequence-widths](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0891-sum-of-subsequence-widths/) | Hard |
 | [0906-super-palindromes](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0906-super-palindromes/) | Hard |
 | [1017-convert-to-base-2](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1017-convert-to-base-2/) | Medium |
+| [1137-n-th-tribonacci-number](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1140-stone-game-ii](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1140-stone-game-ii/) | Medium |
 | [1175-prime-arrangements](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1175-prime-arrangements/) | Easy |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
@@ -714,6 +715,7 @@
 | [0486-predict-the-winner](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0486-predict-the-winner/) | Medium |
 | [0877-stone-game](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0877-stone-game/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0940-distinct-subsequences-ii/) | Hard |
+| [1137-n-th-tribonacci-number](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1140-stone-game-ii](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1140-stone-game-ii/) | Medium |
 | [1301-number-of-paths-with-max-score](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 | [1406-stone-game-iii](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1406-stone-game-iii/) | Hard |
@@ -1052,4 +1054,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0406-queue-reconstruction-by-height](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0406-queue-reconstruction-by-height/) | Medium |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1137-n-th-tribonacci-number](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 <!---LeetCode Topics End-->
