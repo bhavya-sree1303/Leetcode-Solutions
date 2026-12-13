@@ -507,6 +507,7 @@
 | [0344-reverse-string](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0344-reverse-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0532-k-diff-pairs-in-an-array](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
+| [0838-push-dominoes](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0838-push-dominoes/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2825-make-string-a-subsequence-using-cyclic-increments](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2825-make-string-a-subsequence-using-cyclic-increments/) | Medium |
@@ -589,6 +590,7 @@
 | [0640-solve-the-equation](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0640-solve-the-equation/) | Medium |
 | [0709-to-lower-case](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0709-to-lower-case/) | Easy |
 | [0831-masking-personal-information](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0831-masking-personal-information/) | Medium |
+| [0838-push-dominoes](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0838-push-dominoes/) | Medium |
 | [0906-super-palindromes](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0906-super-palindromes/) | Hard |
 | [0940-distinct-subsequences-ii](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0940-distinct-subsequences-ii/) | Hard |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
@@ -721,6 +723,7 @@
 | [0410-split-array-largest-sum](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0435-non-overlapping-intervals](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0486-predict-the-winner](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0486-predict-the-winner/) | Medium |
+| [0838-push-dominoes](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0838-push-dominoes/) | Medium |
 | [0877-stone-game](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0877-stone-game/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0940-distinct-subsequences-ii/) | Hard |
 | [1137-n-th-tribonacci-number](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1137-n-th-tribonacci-number/) | Easy |
