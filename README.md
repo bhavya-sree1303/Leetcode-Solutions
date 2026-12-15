@@ -1119,4 +1119,5 @@
 | ------- | ------- |
 | [0180-consecutive-numbers](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0180-consecutive-numbers/) | Medium |
 | [0197-rising-temperature](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0197-rising-temperature/) | Easy |
+| [0595-big-countries](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0595-big-countries/) | Easy |
 <!---LeetCode Topics End-->
