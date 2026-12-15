@@ -1114,4 +1114,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0180-consecutive-numbers](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0180-consecutive-numbers/) | Medium |
 <!---LeetCode Topics End-->
