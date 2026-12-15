@@ -1122,4 +1122,5 @@
 | [0197-rising-temperature](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0197-rising-temperature/) | Easy |
 | [0577-employee-bonus](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0577-employee-bonus/) | Easy |
 | [0595-big-countries](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0595-big-countries/) | Easy |
+| [1683-invalid-tweets](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1683-invalid-tweets/) | Easy |
 <!---LeetCode Topics End-->
