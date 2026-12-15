@@ -1118,4 +1118,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0180-consecutive-numbers](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0180-consecutive-numbers/) | Medium |
+| [0197-rising-temperature](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0197-rising-temperature/) | Easy |
 <!---LeetCode Topics End-->
