@@ -758,6 +758,7 @@
 | [0486-predict-the-winner](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0486-predict-the-winner/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [0518-coin-change-ii](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0518-coin-change-ii/) | Medium |
+| [0790-domino-and-tromino-tiling](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0790-domino-and-tromino-tiling/) | Medium |
 | [0838-push-dominoes](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0838-push-dominoes/) | Medium |
 | [0877-stone-game](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0877-stone-game/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0940-distinct-subsequences-ii/) | Hard |
