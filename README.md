@@ -247,6 +247,7 @@
 | [2551-put-marbles-in-bags](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2551-put-marbles-in-bags/) | Hard |
 | [2553-separate-the-digits-in-an-array](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2575-find-the-divisibility-array-of-a-string/) | Medium |
+| [2585-number-of-ways-to-earn-points](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2585-number-of-ways-to-earn-points/) | Hard |
 | [2607-make-k-subarray-sums-equal](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2607-make-k-subarray-sums-equal/) | Medium |
 | [2614-prime-in-diagonal](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2614-prime-in-diagonal/) | Easy |
 | [2639-find-the-width-of-columns-of-a-grid](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2639-find-the-width-of-columns-of-a-grid/) | Easy |
@@ -768,6 +769,7 @@
 | [1510-stone-game-iv](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1510-stone-game-iv/) | Hard |
 | [1563-stone-game-v](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1563-stone-game-v/) | Hard |
 | [1872-stone-game-viii](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1872-stone-game-viii/) | Hard |
+| [2585-number-of-ways-to-earn-points](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2585-number-of-ways-to-earn-points/) | Hard |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
@@ -1123,6 +1125,7 @@
 | [0322-coin-change](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0518-coin-change-ii](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0518-coin-change-ii/) | Medium |
+| [2585-number-of-ways-to-earn-points](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2585-number-of-ways-to-earn-points/) | Hard |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1145,4 +1148,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1143-longest-common-subsequence](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
+## Multiple Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2585-number-of-ways-to-earn-points](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/2585-number-of-ways-to-earn-points/) | Hard |
 <!---LeetCode Topics End-->
