@@ -167,6 +167,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0486-predict-the-winner](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0486-predict-the-winner/) | Medium |
+| [0518-coin-change-ii](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0518-coin-change-ii/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0605-can-place-flowers](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0605-can-place-flowers/) | Easy |
@@ -752,6 +753,7 @@
 | [0435-non-overlapping-intervals](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0486-predict-the-winner](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0486-predict-the-winner/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0516-longest-palindromic-subsequence/) | Medium |
+| [0518-coin-change-ii](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0518-coin-change-ii/) | Medium |
 | [0838-push-dominoes](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0838-push-dominoes/) | Medium |
 | [0877-stone-game](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0877-stone-game/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0940-distinct-subsequences-ii/) | Hard |
@@ -1116,6 +1118,7 @@
 | ------- | ------- |
 | [0322-coin-change](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0518-coin-change-ii](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0518-coin-change-ii/) | Medium |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1133,4 +1136,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0322-coin-change](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0322-coin-change/) | Medium |
+| [0518-coin-change-ii](https://github.com/bhavya-sree1303/Leetcode-Solutions/tree/main/0518-coin-change-ii/) | Medium |
 <!---LeetCode Topics End-->
